@@ -1,46 +1,46 @@
-# Awesome-Data-Intelligence-Lakehouse-Platform
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Data Intelligence & Lakehouse Platform Banner" width="100%" />
+</p>
 
-## Top Data Intelligence & Lakehouse Platform Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Data%20Lakehouse-Open%20Table%20Formats-0EA5E9?style=flat-square" alt="Data Lakehouse" />
+  <img src="https://img.shields.io/badge/Updated-December%202026-10B981?style=flat-square" alt="Last Updated" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Data Intelligence & Lakehouse Platform
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Open Table Formats (Iceberg, Delta, Hudi), Distributed SQL Query Engines, Lakehouse Catalogs, Real-Time OLAP Warehouses & AI-Native Data Platforms*  
+> **Curated List of Top SaaS Data Intelligence Platforms & Open-Source Lakehouse GitHub Projects**  
+> *Focused on Open Table Formats (Apache Iceberg, Delta Lake, Apache Hudi, Apache Paimon), Distributed SQL Query Engines, Lakehouse Catalogs, Real-Time OLAP Warehouses & AI-Native Data Platforms.*
 
 **Last updated: December 2026**
 
+This repository tracks the leading **cloud SaaS platforms** and **open-source GitHub projects** in the **Data Intelligence & Lakehouse Platform** ecosystem. Modern lakehouse architectures unify low-cost cloud object storage (S3, GCS, ADLS) with ACID transactional reliability, high-speed distributed SQL analytics, streaming ingestion, unified governance catalogs, and native ML/AI workloads—eliminating silos between data lakes and enterprise data warehouses.
 
+**Key Topics:** `data-lakehouse` · `data-intelligence` · `apache-iceberg` · `delta-lake` · `distributed-sql` · `olap` · `unity-catalog` · `duckdb`
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Intelligence & Lakehouse Platforms**. These platforms unify low-cost cloud object storage with ACID transactional reliability, high-speed distributed SQL analytics, streaming ingestion, governance catalogs, and native ML/AI workloads—eliminating silos between data lakes and enterprise data warehouses.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-**Examples** include Databricks Data Intelligence Platform, Snowflake AI Data Cloud, Google BigQuery, Amazon Redshift, Microsoft Fabric, Teradata VantageCloud, Starburst Galaxy, Dremio Cloud, ClickHouse Cloud, and MotherDuck (the category leaders). 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global data lakehouse market is estimated at **$17.1 billion to $20.5 billion in 2026** (up from ~$15.8 billion in 2025), expanding at an **18%–23% CAGR** driven by enterprise GenAI pipelines and lake-warehouse consolidation. The commercial market is **concentrated (oligopolistic)** rather than fragmented, with the **top 5 players** (Databricks, Microsoft, AWS, Google, and Snowflake) commanding **over 68% of total market share** while the ecosystem standardizes around open table formats like Apache Iceberg and Delta Lake.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for open ACID lakehouse table formats (`Apache Iceberg`, `Delta Lake`, `Apache Hudi`, `Apache Paimon`), distributed & embedded SQL query engines (`Trino`, `Presto`, `DuckDB`, `Apache Doris`, `StarRocks`, `ClickHouse`, `Apache DataFusion`), unified lakehouse catalogs & governance (`Unity Catalog OSS`, `Apache Polaris`, `Project Nessie`, `Apache Gravitino`), and distributed compute & storage backbones (`Apache Spark`, `Apache Flink`, `MinIO`, `LakeFS`) — ideal for data architects, platform engineers, and AI infrastructure teams building sovereign lakehouse stacks.
+---
 
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,130 +55,91 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Dremio Cloud](https://dremio.com)** | Self-service Apache Iceberg lakehouse platform featuring Apache Arrow acceleration, automated Reflections caching, Git-like Nessie catalog management, and semantic views. | Pay-as-you-go starts at **$0.20/DCU** (XS 32-DCU engine ~$6.40/hr) | **Free forever tier** (capped at Small engine size & metadata object limits) | **$2.0B** valuation (~$42M–$66M est. revenue) |
 | **[MotherDuck](https://motherduck.com)** | Serverless cloud data warehouse built around open-source DuckDB enabling hybrid local-and-cloud SQL execution, instant Parquet/Iceberg querying, and effortless sharing. | Business plan starts at **$250/org/mo** + usage | **Free forever (Lite plan)**: **10 GB** storage, **10 hrs/mo** Pulse compute, up to 3 users | **$400M** valuation (~$10M–$13M est. revenue) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
 
+- **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+  High-performance, Kubernetes-native S3-compatible object storage serving as the sovereign storage backbone for modern data lakehouses.
 
-
-- **[Apache Iceberg](https://github.com)**  
-
-  The industry-standard open table format for huge analytic datasets bringing ACID transactions, hidden partitioning, schema evolution, and time travel to S3/GCS/ADLS object storage.
-
-
-
-- **[Delta Lake](https://github.com)**  
-
-  Open-source ACID transactional storage layer for data lakes providing time travel, Liquid Clustering, unified batch/streaming reads and writes, and multi-engine interoperability.
-
-
-
-- **[Trino](https://github.com)**  
-
-  High-performance distributed SQL query engine engineered for fast interactive analytics across Iceberg/Delta data lakes and federated relational/NoSQL databases.
-
-
-
-- **[DuckDB](https://github.com)**  
-
-  Blazing-fast in-process analytical SQL database serving as the premier single-node lakehouse engine for querying Parquet, Iceberg, Delta, and S3 files at memory bandwidth speeds.
-
-
-
-- **[ClickHouse](https://github.com)**  
-
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Ultra-fast open-source columnar OLAP database capable of real-time ingestion and sub-second analytical SQL queries over trillions of rows and S3 data lake tables.
 
-
-
-- **[Apache Spark](https://github.com)**  
-
+- **[Apache Spark](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   The foundational unified analytics engine for large-scale data engineering, distributed SQL, streaming processing, and machine learning across cloud lakehouses.
 
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+  Blazing-fast in-process analytical SQL database serving as the premier single-node lakehouse engine for querying Parquet, Iceberg, Delta, and S3 files at memory bandwidth speeds.
 
-
-- **[Apache Doris](https://github.com)** & **[StarRocks](https://github.com)**  
-
-  Next-generation MPP analytical databases and lakehouse query accelerators delivering sub-second BI concurrency over Apache Iceberg, Hudi, Delta Lake, and Hive tables.
-
-
-
-- **[Unity Catalog (Open Source)](https://github.com)**  
-
-  Open, multi-modal catalog for data and AI governing tabular datasets (Delta, Iceberg, UniForm), unstructured files, AI functions, and Delta Sharing across compute engines.
-
-
-
-- **[Apache Polaris (Incubating)](https://github.com)**  
-
-  Vendor-neutral open-source catalog implementation for Apache Iceberg supporting the Iceberg REST Catalog protocol, credential vending, and fine-grained RBAC.
-
-
-
-- **[Apache Hudi](https://github.com)**  
-
-  Open-source transactional data lake platform specializing in streaming upserts, incremental data processing, record-level indexing, and automated table compaction.
-
-
-
-- **[Apache Paimon](https://github.com)**  
-
-  Lakehouse storage format built for real-time streaming updates and high-throughput Flink/Spark CDC ingestion with primary-key LSM-tree merges.
-
-
-
-- **[Project Nessie](https://github.com)**  
-
-  Git-like transactional catalog for Apache Iceberg enabling multi-table atomic commits, zero-copy data branching, tagging, and CI/CD isolation across lakehouse tables.
-
-
-
-- **[Apache Gravitino](https://github.com)**  
-
-  High-performance federated metadata lake managing relational, lakehouse (Iceberg/Hudi/Paimon), messaging, and AI/fileset catalogs under a single unified namespace.
-
-
-
-- **[Presto (PrestoDB)](https://github.com)**  
-
-  Distributed SQL query engine created at Meta for low-latency, interactive ad-hoc analytics over petabyte-scale data lakes and heterogeneous data sources.
-
-
-
-- **[Apache DataFusion](https://github.com)**  
-
-  Extensible, high-speed query execution engine written in Rust on top of Apache Arrow, powering modern cloud-native lakehouse engines and custom analytical systems.
-
-
-
-- **[MinIO](https://github.com)** & **[LakeFS](https://github.com)**  
-
-  High-performance Kubernetes-native S3 object storage (`MinIO`) paired with Git-like data version control (`LakeFS`) for sovereign, reproducible lakehouse storage.
-
-
-
-- **[Apache Flink](https://github.com)**  
-
+- **[Apache Flink](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
   Stateful stream-processing framework powering continuous real-time lakehouse ingestion, streaming ETL, and event-driven intelligence pipelines.
 
+- **[Apache Arrow](https://github.com/apache/arrow)** [![GitHub stars](https://img.shields.io/github/stars/apache/arrow?style=social&color=white)](https://github.com/apache/arrow/stargazers)  
+  Universal cross-language columnar in-memory data format and zero-copy IPC standard underpinning modern lakehouse query engines.
 
+- **[Presto (PrestoDB)](https://github.com/prestodb/presto)** [![GitHub stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
+  Distributed SQL query engine created at Meta for low-latency, interactive ad-hoc analytics over petabyte-scale data lakes and heterogeneous data sources.
 
-- **[Apache XTable (formerly OneTable)](https://github.com)**  
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+  Next-generation MPP analytical database and lakehouse query accelerator delivering sub-second BI concurrency over Apache Iceberg, Hudi, Delta Lake, and Hive tables.
 
-  Omnidirectional metadata translator providing zero-copy interoperability across Apache Iceberg, Delta Lake, and Apache Hudi table formats.
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+  High-performance distributed SQL query engine engineered for fast interactive analytics across Iceberg/Delta data lakes and federated relational/NoSQL databases.
 
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+  Linux Foundation-hosted MPP analytical database offering vectorized execution and materialized views directly over open lakehouse table formats.
 
+- **[Apache DataFusion](https://github.com/apache/arrow-datafusion)** [![GitHub stars](https://img.shields.io/github/stars/apache/arrow-datafusion?style=social&color=white)](https://github.com/apache/arrow-datafusion/stargazers)  
+  Extensible, high-speed query execution engine written in Rust on top of Apache Arrow, powering modern cloud-native lakehouse engines and custom analytical systems.
 
-### Additional Strong Open-Source Options
+- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+  The industry-standard open table format for huge analytic datasets bringing ACID transactions, hidden partitioning, schema evolution, and time travel to S3/GCS/ADLS object storage.
 
+- **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
+  Open-source ACID transactional storage layer for data lakes providing time travel, Liquid Clustering, unified batch/streaming reads and writes, and multi-engine interoperability.
 
+- **[Apache Hudi](https://github.com/apache/hudi)** [![GitHub stars](https://img.shields.io/github/stars/apache/hudi?style=social&color=white)](https://github.com/apache/hudi/stargazers)  
+  Open-source transactional data lake platform specializing in streaming upserts, incremental data processing, record-level indexing, and automated table compaction.
 
-- **[dbt Core](https://github.com)** and **[SQLMesh](https://github.com)** for modular SQL transformations, testing, and Virtual Data Environments atop lakehouse engines.
+- **[LakeFS](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
+  Git-like data version control for object storage enabling zero-copy branching, atomic commits, and reproducible CI/CD workflows for data lakes.
 
-- **[Apache Arrow & Parquet](https://github.com)** as the universal open columnar in-memory and storage standards underpinning the modern lakehouse ecosystem.
+- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+  Open, multi-modal catalog for data and AI governing tabular datasets (Delta, Iceberg, UniForm), unstructured files, AI functions, and Delta Sharing across compute engines.
 
-- **[Apache Superset](https://github.com)** and **[Metabase](https://github.com)** for self-service BI dashboards and SQL exploration directly over Trino, StarRocks, ClickHouse, and DuckDB.
+- **[Apache Gravitino](https://github.com/apache/gravitino)** [![GitHub stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
+  High-performance federated metadata lake managing relational, lakehouse (Iceberg/Hudi/Paimon), messaging, and AI/fileset catalogs under a single unified namespace.
 
-- **[DataHub](https://github.com)** and **[OpenMetadata](https://github.com)** for enterprise data discovery, column-level lineage, and glossary governance.
+- **[Apache Paimon](https://github.com/apache/paimon)** [![GitHub stars](https://img.shields.io/github/stars/apache/paimon?style=social&color=white)](https://github.com/apache/paimon/stargazers)  
+  Lakehouse storage format built for real-time streaming updates and high-throughput Flink/Spark CDC ingestion with primary-key LSM-tree merges.
 
-- **[Ray](https://github.com)** and **[MLflow](https://github.com)** for distributed AI/ML training, inference, and model lifecycle management directly over lakehouse tables.
+- **[Apache Polaris (Incubating)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+  Vendor-neutral open-source catalog implementation for Apache Iceberg supporting the Iceberg REST Catalog protocol, credential vending, and fine-grained RBAC.
+
+- **[Project Nessie](https://github.com/projectnessie/nessie)** [![GitHub stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers)  
+  Git-like transactional catalog for Apache Iceberg enabling multi-table atomic commits, zero-copy data branching, tagging, and CI/CD isolation across lakehouse tables.
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Open a Pull Request to add or update SaaS platforms or open-source lakehouse projects. Please keep descriptions factual, include official links, and verify pricing/star metrics.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-Intelligence-Lakehouse-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-Intelligence-Lakehouse-Platform&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Data Intelligence & Lakehouse Platform**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own lakehouse stack reference
+- 📢 **Share** it with data engineers, architects, and AI infrastructure teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and updates!
