@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Data Intelligence Platform](https://databricks.com)**  
-
-  Unified cloud lakehouse platform combining Apache Spark, Delta Lake, Unity Catalog governance, Databricks SQL, Mosaic AI, and Lakehouse Apps on open cloud storage.
-
-
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-
-  Multi-cloud elastic data warehouse and lakehouse platform featuring separated storage and compute, native Apache Iceberg support, Snowpark, Cortex AI, and zero-copy Data Sharing.
-
-
-
-- **[Google BigQuery](https://google.com)**  
-
-  Serverless, petabyte-scale enterprise data warehouse and lakehouse engine with built-in BigLake Iceberg support, BigQuery ML, Vertex AI integration, and BI Engine acceleration.
-
-
-
-- **[Amazon Redshift](https://amazon.com)**  
-
-  Cloud data warehouse and lakehouse analytics service integrating directly with Amazon S3 open table formats (Redshift Spectrum), zero-ETL operational database syncs, and SageMaker AI.
-
-
-
-- **[Microsoft Fabric](https://microsoft.com)**  
-
-  All-in-one SaaS data analytics and lakehouse platform built around OneLake (Parquet/Delta), Synapse Data Engineering, Real-Time Intelligence, Power BI, and Copilot.
-
-
-
-- **[ClickHouse Cloud](https://clickhouse.com)**  
-
-  Serverless, ultra-fast columnar OLAP and real-time analytics cloud service powered by open-source ClickHouse with separated object storage and shared-merge-tree scaling.
-
-
-
-- **[Starburst Galaxy](https://starburst.io)**  
-
-  Fully managed distributed SQL and Iceberg lakehouse platform powered by Trino enabling federated queries and cross-cloud analytics without data movement.
-
-
-
-- **[Dremio Cloud](https://dremio.com)**  
-
-  Self-service Apache Iceberg lakehouse platform featuring Apache Arrow acceleration, automated Reflections caching, Git-like Nessie catalog management, and semantic views.
-
-
-
-- **[Teradata VantageCloud](https://teradata.com)**  
-
-  Enterprise hybrid and multi-cloud analytics and lakehouse platform uniting high-concurrency SQL, ClearScape Analytics AI/ML, and open object-store integration.
-
-
-
-- **[MotherDuck](https://motherduck.com)**  
-
-  Serverless cloud data warehouse built around open-source DuckDB enabling hybrid local-and-cloud SQL execution, instant Parquet/Iceberg querying, and effortless sharing.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Amazon Redshift](https://amazon.com)** | Cloud data warehouse and lakehouse analytics service integrating directly with Amazon S3 open table formats (Redshift Spectrum), zero-ETL operational database syncs, and SageMaker AI. | Serverless starts at **$0.375/RPU-hour** (60-sec min) + **$0.024/GB-mo** storage | **90-day free trial** with **$300 in credits** for Redshift Serverless compute | **$716.9B** FY2025 revenue (Amazon) |
+| **[Google BigQuery](https://google.com)** | Serverless, petabyte-scale enterprise data warehouse and lakehouse engine with built-in BigLake Iceberg support, BigQuery ML, Vertex AI integration, and BI Engine acceleration. | On-demand queries start at **$6.25/TiB** scanned + **$0.023/GiB-mo** active storage | **Free forever**: **1 TiB/month** query processing & **10 GiB/month** active storage (BigQuery Sandbox) | **$402.8B** FY2025 revenue (Alphabet) |
+| **[Microsoft Fabric](https://microsoft.com)** | All-in-one SaaS data analytics and lakehouse platform built around OneLake (Parquet/Delta), Synapse Data Engineering, Real-Time Intelligence, Power BI, and Copilot. | Pay-as-you-go F2 capacity starts at **$0.36/hr** (~$262.80/mo always-on) + **$0.023/GB-mo** OneLake storage | **60-day free trial** with F64-equivalent capacity & up to **1 TB** OneLake storage | **$281.7B** FY2025 revenue (Microsoft) |
+| **[Databricks Data Intelligence Platform](https://databricks.com)** | Unified cloud lakehouse platform combining Apache Spark, Delta Lake, Unity Catalog governance, Databricks SQL, Mosaic AI, and Lakehouse Apps on open cloud storage. | Standard/Jobs Light starts at **$0.35–$0.50+/DBU** (plus cloud VM/storage costs) | **14–28 day free trial** with **~$400 in DBU credits** (plus free Community Edition for learning) | **$190B** valuation (~$7B+ ARR) |
+| **[Snowflake AI Data Cloud](https://snowflake.com)** | Multi-cloud elastic data warehouse and lakehouse platform featuring separated storage and compute, native Apache Iceberg support, Snowpark, Cortex AI, and zero-copy Data Sharing. | Standard Edition starts at **$2.00/credit** + **$23/TB-mo** storage | **30-day free trial** with **$400 in credits** (no credit card required) | **~$75B–$90B** market cap ($4.68B FY2026 revenue) |
+| **[ClickHouse Cloud](https://clickhouse.com)** | Serverless, ultra-fast columnar OLAP and real-time analytics cloud service powered by open-source ClickHouse with separated object storage and shared-merge-tree scaling. | Basic tier starts at **$0.2181/compute unit-hr** (~$159.21/mo always-on) + **$25.30/TB-mo** storage | **30-day free trial** with **$300 in credits** | **$25B** valuation (~$400M–$500M ARR) |
+| **[Starburst Galaxy](https://starburst.io)** | Fully managed distributed SQL and Iceberg lakehouse platform powered by Trino enabling federated queries and cross-cloud analytics without data movement. | Pro tier starts at **$0.50/credit** (Enterprise $0.75/credit) | **30-day free trial** with **$500 in credits**; downgrades to **forever-free tier** (up to 3 clusters) | **$3.35B** valuation ($100M+ ARR) |
+| **[Teradata VantageCloud](https://teradata.com)** | Enterprise hybrid and multi-cloud analytics and lakehouse platform uniting high-concurrency SQL, ClearScape Analytics AI/ML, and open object-store integration. | Elastic compute starts around **$4.80–$7.20+/hr** + **$23/TB-mo** storage | **30-day free trial** (Vantage Trial sandbox via request) | **~$3.0B–$3.5B** market cap ($1.67B TTM revenue) |
+| **[Dremio Cloud](https://dremio.com)** | Self-service Apache Iceberg lakehouse platform featuring Apache Arrow acceleration, automated Reflections caching, Git-like Nessie catalog management, and semantic views. | Pay-as-you-go starts at **$0.20/DCU** (XS 32-DCU engine ~$6.40/hr) | **Free forever tier** (capped at Small engine size & metadata object limits) | **$2.0B** valuation (~$42M–$66M est. revenue) |
+| **[MotherDuck](https://motherduck.com)** | Serverless cloud data warehouse built around open-source DuckDB enabling hybrid local-and-cloud SQL execution, instant Parquet/Iceberg querying, and effortless sharing. | Business plan starts at **$250/org/mo** + usage | **Free forever (Lite plan)**: **10 GB** storage, **10 hrs/mo** Pulse compute, up to 3 users | **$400M** valuation (~$10M–$13M est. revenue) |
 
 
 
